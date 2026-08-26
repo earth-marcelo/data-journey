@@ -1,0 +1,17 @@
+# Ignore PyCharm configuration files
+.idea/
+
+# Ignore local SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Ignore Python caches and virtual environments
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Ignore temporary study files
+99-temp-files/
+.DS_Store
